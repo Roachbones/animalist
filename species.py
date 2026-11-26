@@ -851,6 +851,9 @@ for k,v in {
     'rocky mountain wood tick': 'dermacentor andersoni', # duplicate redirect of different case
     'dismalite': 'dismalites', # done
     'hooded tick spider': 'hooded tickspider', # done
+    'ant bag beetle': 'clytra laeviuscula', # done
+    'indian jumping ant': 'harpegnathos saltator', # done
+    'cactus bee': 'diadasia rinconis', # done
     # overrides
     'white owl': 'snowy owl',
     # would be solved by taking taxon from wikipedia instead of wikidata: elephant, neaderthal?

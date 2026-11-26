@@ -779627,6 +779627,8 @@ LOWER_TITLE_TO_ID={
  "dismalite": "Q7101697",
  "hooded tick spider": "Q19120",
  "ant bag beetle": "Q460810",
+ "indian jumping ant": "Q4040435",
+ "cactus bee": "Q3104592",
  "crab": "Q752188",
  "queen crab": "Q2717246",
  "snowy albatross": "Q208682",
