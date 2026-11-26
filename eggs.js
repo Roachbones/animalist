@@ -248,11 +248,11 @@ function validGuessEggMessage(guess, guessId) {
     ) {
         return "I'M MELTING!!!!!"; // this is funnier
     }
-    if (h‌ash(guessId)==5714064253812690){
+    /*if (h‌ash(guessId)==5714064253812690){
         queueShyTrivium(
             '<a href=https://' + ID_TO_TITLE[guessId] + 's.com target=_blank><img src=https://' + ID_TO_TITLE[guessId] + 's.com/button.png width=88 height=31></a>'
         );
-    }
+    }*/
     if (guess=='elf') { return "Surely you mean the butterfly?"; }
     if (guess=='featherless biped') { MONONYMS['Q15978631'] = ['𓅾']; return "That's me?"; }
     if (guessId=='Q15978631') { return "That's me!"; }
